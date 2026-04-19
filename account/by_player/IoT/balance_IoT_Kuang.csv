@@ -110,3 +110,14 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20251117,IoT,Kuang,KuangIoT,60.0,1,641.0,60,0,581.0
 20251208,IoT,Kuang,KuangIoT,67.0,1,581.0,67,0,514.0
 20251222,IoT,Kuang,KuangIoT,90.0,1,514.0,90,0,424.0
+20260112,IoT,Kuang,KuangIoT,135.0,1,424.0,135,0,289.0
+20260119,IoT,Kuang,KuangIoT,130.0,1,289.0,130,0,159.0
+20260126,IoT,Kuang,KuangIoT,119.0,1,159.0,119,0,40.0
+20260202,IoT,Kuang,KuangIoT,80.0,1,40.0,80,0,-40.0
+20260216,IoT,Kuang,KuangIoT,69.0,1,-40.0,69,0,-109.0
+20260302,IoT,Kuang,KuangIoT,98.0,1,-109.0,98,0,-207.0
+20260309,IoT,Kuang,KuangIoT,100.0,1,-207.0,100,0,-307.0
+20260316,IoT,Kuang,KuangIoT,95.0,1,-307.0,95,0,-402.0
+20260323,IoT,Kuang,KuangIoT,95.0,1,-402.0,95,0,-497.0
+20260330,IoT,Kuang,KuangIoT,75.0,1,-497.0,75,0,-572.0
+20260407,IoT,Kuang,KuangIoT,86.0,1,-572.0,86,0,-658.0

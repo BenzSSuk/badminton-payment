@@ -26,7 +26,7 @@ FOLDER_IMG_RECORD_LOCAL = os.path.join(FOLDER_PROJECT, 'data', 'billing')
 
 import lib.DataProcessing as mylib
 
-year = '2025'
+year = '2026'
 
 # load daily player checklist
 if len(sys.argv) > 1:

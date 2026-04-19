@@ -24,7 +24,7 @@ FOLDER_PROJECT = checkSysPathAndAppend(folderFile, 2)
 FOLDER_DATA = pjoin(FOLDER_PROJECT, 'data')
 FOLDER_SPLITDAY = pjoin(FOLDER_DATA, 'split_day')
 
-year = '2025'
+year = '2026'
 
 FOLDER_RECORD_EXCEL = pjoin(FOLDER_SPLITDAY, 'player_excel', year)
 if not os.path.exists(FOLDER_RECORD_EXCEL):
