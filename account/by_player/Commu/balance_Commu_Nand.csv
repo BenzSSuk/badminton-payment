@@ -35,3 +35,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20231120,Commu,Nand,NandCommu,42.0,0,2.0,0,0.0,2.0
 20231127,Commu,Nand,NandCommu,48.0,0,2.0,0,0.0,2.0
 20250721,Commu,Nand,NandCommu,68.0,1,2.0,68,0.0,-66.0
+"3/11/2025, 9:13:37",Commu,Nand,NandCommu,0.0,0,-66.0,0,66.0,0.0

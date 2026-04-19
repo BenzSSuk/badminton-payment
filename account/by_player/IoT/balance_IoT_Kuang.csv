@@ -104,3 +104,9 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20251006,IoT,Kuang,KuangIoT,114.0,1,109.0,114,0,-5.0
 20251020,IoT,Kuang,KuangIoT,102.0,1,-5.0,102,0,-107.0
 20251027,IoT,Kuang,KuangIoT,93.0,1,-107.0,93,0,-200.0
+"3/11/2025, 15:15:55",IoT,Kuang,KuangIoT,0.0,0,-200.0,0,1000,800.0
+20251103,IoT,Kuang,KuangIoT,64.0,1,800.0,64,0,736.0
+20251110,IoT,Kuang,KuangIoT,95.0,1,736.0,95,0,641.0
+20251117,IoT,Kuang,KuangIoT,60.0,1,641.0,60,0,581.0
+20251208,IoT,Kuang,KuangIoT,67.0,1,581.0,67,0,514.0
+20251222,IoT,Kuang,KuangIoT,90.0,1,514.0,90,0,424.0

@@ -47,3 +47,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20241021,IoT,Book,BookIoT,31.0,1,0.0,31,0.0,-31.0
 20241028,IoT,Book,BookIoT,29.0,1,-31.0,29,0.0,-60.0
 "23/2/2025, 21:19:01",IoT,Book,BookIoT,0.0,0,-60.0,0,60.0,0.0
+20251208,IoT,Book,BookIoT,67.0,1,0.0,67,0.0,-67.0

@@ -82,3 +82,9 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20250922,Head,Max,MaxHead,78.0,1,-354.0,78,0.0,-432.0
 20251020,Head,Max,MaxHead,102.0,1,-432.0,102,0.0,-534.0
 20251027,Head,Max,MaxHead,93.0,1,-534.0,93,0.0,-627.0
+"3/11/2025, 9:07:06",Head,Max,MaxHead,0.0,0,-627.0,0,1200.0,573.0
+20251103,Head,Max,MaxHead,64.0,1,573.0,64,0.0,509.0
+20251110,Head,Max,MaxHead,95.0,1,509.0,95,0.0,414.0
+20251117,Head,Max,MaxHead,60.0,1,414.0,60,0.0,354.0
+20251208,Head,Max,MaxHead,67.0,1,354.0,67,0.0,287.0
+20251222,Head,Max,MaxHead,90.0,1,287.0,90,0.0,197.0
