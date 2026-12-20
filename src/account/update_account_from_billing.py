@@ -60,6 +60,18 @@ list_dir.sort()
 list_folder.sort()
 list_file.sort()
 n_file = len(list_file)
+
+# check every player code before billing anyone: stopping halfway through a day
+# would bill the first players again on the next run
+list_unknown_player = []
+for path_file_listplayer in list_dir:
+    dfPlayerCheck = pd.read_excel(path_file_listplayer)
+    for player_code in dfPlayerCheck['player_code'].unique():
+        if player_code not in df_user_code.index:
+            list_unknown_player.append(f'{os.path.basename(path_file_listplayer)}: {player_code}')
+if len(list_unknown_player) > 0:
+    raise ValueError('player_code not found in user_code.csv, no one was billed:\n' + '\n'.join(list_unknown_player))
+
 if n_file > 0:
     # sort by date
     for ifile in range(n_file):
