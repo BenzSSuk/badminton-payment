@@ -46,6 +46,12 @@ list_dict_script = [
         "mode": ["auto", "sync"]
     },
     {
+        "task_info": "check every synced name is in user_code.csv",
+        "folder": pjoin("src", "ggsheet"),
+        "script_name": "check_player.py",
+        "mode": ["auto", "local"]
+    },
+    {
         "task_info": "split raw_log.csv file to log_day.csv",
         "folder": pjoin("src", "ggsheet"),
         "script_name": "split_log_day.py",

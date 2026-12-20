@@ -67,15 +67,21 @@ if n_files > 0:
             filename_account_player = f'balance_{player_team}_{player_name}.csv'
             folder_account_player = pjoin(FOLDER_PROJECT, 'account', 'by_player', player_team)
             path_account_player = pjoin(folder_account_player, filename_account_player)
-            dfBalancePlayerHist = pd.read_csv(path_account_player, index_col=False)
-            
-            # check is already update this transaction or not
-            if timestamp_pay in dfBalancePlayerHist['date'].to_list():
-                print(f'found this transaction {timestamp_pay} in player histrory, skipping...')
-                continue
-            
+            if os.path.exists(path_account_player):
+                dfBalancePlayerHist = pd.read_csv(path_account_player, index_col=False)
+
+                # check is already update this transaction or not
+                if timestamp_pay in dfBalancePlayerHist['date'].to_list():
+                    print(f'found this transaction {timestamp_pay} in player histrory, skipping...')
+                    continue
+
+                balance_prev = dfBalancePlayerHist['balance'].iloc[-1]
+
+            else:
+                # player is in user_code.csv but has no account yet, start from 0
+                balance_prev = 0
+
             # calculate balance
-            balance_prev = dfBalancePlayerHist['balance'].iloc[-1]
             balance_current = balance_prev + player_pay
             
             # update player history
