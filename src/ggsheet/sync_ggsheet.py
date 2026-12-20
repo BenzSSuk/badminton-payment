@@ -53,7 +53,7 @@ if __name__ == "__main__":
     sheet = mylib.SpreadSheet(creds=creds, spreadsheet_id=spreadsheet_info['spreadsheet_id'])
     folder_file = pjoin(FOLDER_DATA, 'ggsheet', 'landing', 'player')
     filename = 'ggsheet_player.csv'
-    is_write_successed = sheet.read_and_write(sheet_name='log', sheet_range='a1:b200',
+    is_write_successed = sheet.read_and_write(sheet_name='log', sheet_range='a1:b',
                                               folder_file=folder_file, filename=filename,
                                               header_timestamp='timestamp', format_ts='%Y-%m-%d %H:%M',
                                               delete_row=True)
