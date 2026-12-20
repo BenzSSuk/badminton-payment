@@ -60,3 +60,13 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20260316,IoT,Pond,PondIoT,95.0,1,-930.0,95,0.0,-1025.0
 20260330,IoT,Pond,PondIoT,75.0,1,-1025.0,75,0.0,-1100.0
 20260407,IoT,Pond,PondIoT,86.0,1,-1100.0,86,0.0,-1186.0
+"19/4/2026, 23:10:43",IoT,Pond,PondIoT,0.0,0,-1186.0,0,1186.0,0.0
+20260420,IoT,Pond,PondIoT,63.0,1,0.0,63,0.0,-63.0
+20260511,IoT,Pond,PondIoT,63.0,1,-63.0,63,0.0,-126.0
+20260518,IoT,Pond,PondIoT,76.0,1,-126.0,76,0.0,-202.0
+20260525,IoT,Pond,PondIoT,91.0,1,-202.0,91,0.0,-293.0
+20260608,IoT,Pond,PondIoT,64.0,1,-293.0,64,0.0,-357.0
+20260615,IoT,Pond,PondIoT,95.0,1,-357.0,95,0.0,-452.0
+20260622,IoT,Pond,PondIoT,63.0,1,-452.0,63,0.0,-515.0
+20260727,IoT,Pond,PondIoT,63.0,1,-515.0,63,0.0,-578.0
+20261123,IoT,Pond,PondIoT,54.0,1,-578.0,54,0.0,-632.0

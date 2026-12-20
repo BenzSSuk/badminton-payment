@@ -86,15 +86,18 @@ for i, path_logday_player in enumerate(list_dir):
         external_pay = df_shuttlecock_logday['external_pay'][0]
         if math.isnan(external_pay):
             external_pay = 0
-        # pay_to_external = df_shuttlecock_logday['pay_to_external'][0]
-        total_cost = (shuttlecock_price_current * n_shuttlecock) - external_pay
+        pay_to_external = df_shuttlecock_logday['pay_to_external'][0]
+        if math.isnan(pay_to_external):
+            pay_to_external = 0
+        # external_pay: outsiders paid us, pay_to_external: we paid outsiders
+        total_cost = (shuttlecock_price_current * n_shuttlecock) - external_pay + pay_to_external
         n_player = n_row
         price_per_player = np.ceil(total_cost/n_player)
 
         df_listplayer.loc[0, 'price_shuttle'] = shuttlecock_price_current
         df_listplayer.loc[0, 'n_shuttle'] = n_shuttlecock
         df_listplayer.loc[0, 'external_pay'] = external_pay
-        # df_listplayer.loc[0, 'pay_to_external'] = 0
+        df_listplayer.loc[0, 'pay_to_external'] = pay_to_external
         df_listplayer.loc[0, 'total'] = total_cost
         df_listplayer.loc[0, 'n_player'] = n_player
         df_listplayer.loc[0, 'price_per_player'] = price_per_player

@@ -110,3 +110,25 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20260323,Head,Pong,PongHead,95.0,1,-620.0,95,0.0,-715.0
 20260330,Head,Pong,PongHead,75.0,1,-715.0,75,0.0,-790.0
 20260407,Head,Pong,PongHead,86.0,1,-790.0,86,0.0,-876.0
+"19/4/2026, 23:29:14",Head,Pong,PongHead,0.0,0,-876.0,0,1500.0,624.0
+20260420,Head,Pong,PongHead,63.0,1,624.0,63,0.0,561.0
+20260427,Head,Pong,PongHead,95.0,1,561.0,95,0.0,466.0
+20260511,Head,Pong,PongHead,63.0,1,466.0,63,0.0,403.0
+20260608,Head,Pong,PongHead,64.0,1,403.0,64,0.0,339.0
+20260615,Head,Pong,PongHead,95.0,1,339.0,95,0.0,244.0
+20260622,Head,Pong,PongHead,63.0,1,244.0,63,0.0,181.0
+20260629,Head,Pong,PongHead,63.0,1,181.0,63,0.0,118.0
+20260706,Head,Pong,PongHead,63.0,1,118.0,63,0.0,55.0
+20260713,Head,Pong,PongHead,63.0,1,55.0,63,0.0,-8.0
+20260727,Head,Pong,PongHead,63.0,1,-8.0,63,0.0,-71.0
+20260803,Head,Pong,PongHead,76.0,1,-71.0,76,0.0,-147.0
+20260810,Head,Pong,PongHead,72.0,1,-147.0,72,0.0,-219.0
+20260817,Head,Pong,PongHead,116.0,1,-219.0,116,0.0,-335.0
+20260824,Head,Pong,PongHead,90.0,1,-335.0,90,0.0,-425.0
+20260907,Head,Pong,PongHead,84.0,1,-425.0,84,0.0,-509.0
+20260914,Head,Pong,PongHead,72.0,1,-509.0,72,0.0,-581.0
+20261005,Head,Pong,PongHead,84.0,1,-581.0,84,0.0,-665.0
+20261102,Head,Pong,PongHead,95.0,1,-665.0,95,0.0,-760.0
+20261123,Head,Pong,PongHead,54.0,1,-760.0,54,0.0,-814.0
+20261130,Head,Pong,PongHead,63.0,1,-814.0,63,0.0,-877.0
+20261214,Head,Pong,PongHead,58.0,1,-877.0,58,0.0,-935.0

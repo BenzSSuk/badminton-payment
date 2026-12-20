@@ -28,3 +28,6 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20250616,External,Ponpat,PonpatExternal,117,1,324.0,117,0,207.0
 20250707,External,Ponpat,PonpatExternal,48,1,207.0,48,0,159.0
 20250818,External,Ponpat,PonpatExternal,91,1,159.0,91,0,68.0
+20261012,External,Ponpat,PonpatExternal,84,1,68.0,84,0,-16.0
+20261130,External,Ponpat,PonpatExternal,63,1,-16.0,63,0,-79.0
+20261214,External,Ponpat,PonpatExternal,58,1,-79.0,58,0,-137.0

@@ -10,3 +10,5 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20241021,SA,Praew,PraewSA,31,1,0.0,31,0,-31.0
 20241028,SA,Praew,PraewSA,29,1,-31.0,29,0,-60.0
 "23/2/2025, 21:19:54",SA,Praew,PraewSA,0,0,-60.0,0,60,0.0
+20260907,SA,Praew,PraewSA,84,1,0.0,84,0,-84.0
+20260914,SA,Praew,PraewSA,72,1,-84.0,72,0,-156.0

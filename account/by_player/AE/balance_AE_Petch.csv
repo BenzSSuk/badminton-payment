@@ -1,0 +1,4 @@
+date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bill,payment,balance
+20261102,AE,Petch,PetchAE,95,1,0,95,0,-95
+20261116,AE,Petch,PetchAE,75,1,-95,75,0,-170
+20261130,AE,Petch,PetchAE,63,1,-170,63,0,-233
