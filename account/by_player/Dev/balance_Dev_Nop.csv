@@ -69,3 +69,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20251208,Dev,Nop,NopDev,67.0,1,73.0,67,0.0,6.0
 20261019,Dev,Nop,NopDev,74.0,1,6.0,74,0.0,-68.0
 20261026,Dev,Nop,NopDev,111.0,1,-68.0,111,0.0,-179.0
+"20/12/2026, 20:00:45",Dev,Nop,NopDev,0.0,0,-179.0,0,300.0,121.0

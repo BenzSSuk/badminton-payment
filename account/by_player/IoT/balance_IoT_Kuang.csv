@@ -151,3 +151,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20261123,IoT,Kuang,KuangIoT,54.0,1,-1742.0,54,0,-1796.0
 20261130,IoT,Kuang,KuangIoT,63.0,1,-1796.0,63,0,-1859.0
 20261214,IoT,Kuang,KuangIoT,58.0,1,-1859.0,58,0,-1917.0
+"20/12/2026, 21:34:57",IoT,Kuang,KuangIoT,0.0,0,-1917.0,0,2500.0,583.0

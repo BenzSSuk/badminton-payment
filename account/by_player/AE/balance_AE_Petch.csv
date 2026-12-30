@@ -2,3 +2,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20261102,AE,Petch,PetchAE,95,1,0,95,0,-95
 20261116,AE,Petch,PetchAE,75,1,-95,75,0,-170
 20261130,AE,Petch,PetchAE,63,1,-170,63,0,-233
+"21/12/2026, 10:02:05",AE,Petch,PetchAE,0.0,0,-233.0,0,250.0,17.0

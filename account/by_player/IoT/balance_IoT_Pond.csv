@@ -70,3 +70,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20260622,IoT,Pond,PondIoT,63.0,1,-452.0,63,0.0,-515.0
 20260727,IoT,Pond,PondIoT,63.0,1,-515.0,63,0.0,-578.0
 20261123,IoT,Pond,PondIoT,54.0,1,-578.0,54,0.0,-632.0
+"20/12/2026, 21:45:08",IoT,Pond,PondIoT,0.0,0,-632.0,0,632.0,0.0

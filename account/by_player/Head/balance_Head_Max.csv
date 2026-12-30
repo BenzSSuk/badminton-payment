@@ -118,3 +118,4 @@ date,team,player_name,player_code,price_per_player,n_player_come,balance_prev,bi
 20261109,Head,Max,MaxHead,63.0,1,-935.0,63,0.0,-998.0
 20261116,Head,Max,MaxHead,75.0,1,-998.0,75,0.0,-1073.0
 20261130,Head,Max,MaxHead,63.0,1,-1073.0,63,0.0,-1136.0
+"20/12/2026, 21:33:47",Head,Max,MaxHead,0.0,0,-1136.0,0,2000.0,864.0
